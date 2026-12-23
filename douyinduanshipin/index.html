@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音短视频拍摄方案_抖音短视频拍摄方案策划_抖音短视频拍摄方案模板</title>
+<meta name="description" content="抖音短视频拍摄方案全流程拆解：选题脚本、分镜表、设备清单、灯光布景、拍摄节奏与剪辑发布模板，为品牌与创作者提供可落地的抖音短视频拍摄方案。">
+<meta name="keywords" content="抖音短视频拍摄方案,抖音短视频拍摄方案策划,抖音短视频拍摄方案模板">
+<meta name="author" content="匀镜工作室">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yunjing-studio.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="抖音短视频拍摄方案_抖音短视频拍摄方案策划_抖音短视频拍摄方案模板">
+<meta property="og:description" content="从选题脚本到分镜执行与剪辑发布，一套完整的抖音短视频拍摄方案方法论与可复用模板。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1F6F6B;
+  --primary-dark:#14504D;
+  --primary-soft:#E3F1EF;
+  --accent:#F0A63A;
+  --accent-soft:#FDF1DF;
+  --ink:#15232B;
+  --ink-2:#44606B;
+  --line:#D6E3E6;
+  --bg:#F6FAFA;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(21,35,43,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  line-height:1.8;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+.wrap{width:min(var(--maxw),92%);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,1.4vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.55rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),#2F9C93);
+  color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;
+  display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;
+  font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-soft)}
+.site-nav{
+  display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;
+}
+.site-nav a{
+  padding:.45rem .7rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .18s,color .18s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--primary);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(240,166,58,.22),transparent 45%),
+    linear-gradient(160deg,var(--primary-soft) 0%,#FFFFFF 62%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.2rem;align-items:center;
+  padding:clamp(2rem,5vw,4.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);
+  line-height:1.28;margin:.4rem 0 .9rem;
+  letter-spacing:.005em;
+}
+.hero h1 .hl{
+  background:linear-gradient(transparent 62%,var(--accent-soft) 62%);
+  padding:0 .1em;
+}
+.kicker{
+  display:inline-block;
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--primary-dark);background:var(--accent-soft);
+  border:1px solid #F3D7A8;border-radius:999px;
+  padding:.28rem .85rem;text-transform:uppercase;
+}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,1.1vw,1.08rem);max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:12px;padding:.7rem 1.3rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;font-family:inherit;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--primary-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+  position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(21,35,43,.82);color:#fff;
+  padding:.4rem .85rem;border-radius:999px;font-size:.8rem;font-weight:600;
+  backdrop-filter:blur(6px);
+}
+.stat-row{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1rem;margin-top:1.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--primary);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.95rem);
+  margin:.35rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--primary);text-transform:uppercase;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;position:relative;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#BBD8D5}
+.step .num{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:var(--primary-soft);color:var(--primary-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1.06rem;margin:.1rem 0 .5rem}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{background:var(--primary-soft);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.5rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:200px;
+}
+.search-box input::placeholder{color:#8FA6AD}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#BBD8D5}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(255,255,255,.94);color:var(--primary-dark);
+  font-size:.74rem;font-weight:800;border-radius:999px;padding:.22rem .7rem;
+  border:1px solid var(--line);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;flex:1}
+.meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:#6E8791}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .18s;
+}
+.icon-btn:hover{background:var(--primary-soft);color:var(--primary-dark)}
+.icon-btn[data-active="true"]{background:var(--accent-soft);border-color:#F0D3A2;color:#8A5A10}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem 1rem;font-size:.95rem;
+}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--primary-soft);color:var(--primary-dark);font-weight:800;font-size:.86rem;white-space:nowrap}
+tbody tr:hover{background:#FAFDFD}
+tbody tr:last-child td{border-bottom:0}
+td strong{color:var(--primary-dark)}
+
+/* two-column prose */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose h3{font-size:1.1rem;margin:1.4rem 0 .5rem}
+.figure-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.figure-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.85rem 1rem;font-size:.85rem;color:var(--ink-2);border-top:1px solid var(--line)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:82ch}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq:hover{border-color:#BBD8D5}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;gap:.8rem;align-items:center;justify-content:space-between;cursor:pointer;
+}
+.faq button:hover{background:#FAFDFD}
+.faq .msign{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:var(--primary-soft);color:var(--primary-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  transition:transform .2s,background .2s;
+}
+.faq[data-open="true"] .msign{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq[data-open="true"] .answer{max-height:420px}
+.faq .answer p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(140deg,var(--primary-dark),#2F9C93);
+  color:#EAF6F4;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .8rem;font-size:clamp(1.3rem,2.3vw,1.85rem)}
+.cta p{margin:0;color:#CFE8E5;font-size:.96rem}
+.cta .btn-primary{background:#fff;color:var(--primary-dark)}
+.cta .btn-primary:hover{background:var(--accent-soft)}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.cta-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.4rem;font-size:.92rem;color:#D8EDEB}
+.cta-list li::before{content:"●";color:var(--accent);font-size:.6rem;margin-right:.55rem;vertical-align:middle}
+
+/* footer */
+.site-footer{background:#10222A;color:#B9CDD2;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{margin:0 0 .8rem;font-size:.9rem;color:#9FB6BC}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#B9CDD2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8AA4AA;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;
+  font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(20,80,77,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top[data-show="true"]{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);
+  background:rgba(21,35,43,.94);color:#fff;padding:.65rem 1.2rem;
+  border-radius:999px;font-size:.88rem;font-weight:600;z-index:90;
+  opacity:0;visibility:hidden;transition:all .25s;pointer-events:none;
+  max-width:86vw;text-align:center;
+}
+.toast[data-show="true"]{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .site-nav{
+    flex-basis:100%;flex-direction:column;gap:.15rem;
+    max-height:0;overflow:hidden;margin-left:0;
+    transition:max-height .28s ease;
+  }
+  .site-nav[data-open="true"]{max-height:420px;padding-bottom:.6rem}
+  .site-nav a{padding:.6rem .7rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{gap:.7rem}
+  table{min-width:520px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="匀镜工作室 首页">
+      <span class="logo-mark" aria-hidden="true">匀镜</span>
+      <span>匀镜短视频工坊</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#flow">拍摄流程</a>
+      <a href="#cases">方案模板</a>
+      <a href="#kit">器材配置</a>
+      <a href="#craft">实战解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Brand Production Studio</span>
+        <h1>抖音短视频拍摄方案<span class="hl">全流程拆解</span></h1>
+        <p class="lead">从前三秒钩子设计、分镜脚本，到灯光布景、运镜节奏与发布策略——一套可直接套用的<strong>抖音短视频拍摄方案</strong>，帮品牌账号与个人创作者把内容拍得像排过队。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看方案模板</a>
+          <a class="btn btn-ghost" href="#contact">预约方案评估</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>7 个</b><span>方案执行环节</span></div>
+          <div class="stat"><b>28 分钟</b><span>标准短视频时长区间</span></div>
+          <div class="stat"><b>12 套</b><span>可复用分镜模板</span></div>
+          <div class="stat"><b>4 类</b><span>产地场景与人设定位</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" alt="摄影棚内摄影师正在用稳定器拍摄竖屏抖音短视频场景" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">竖屏 9:16 · 现场执行中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Flow / 流程</span>
+        <h2>一份抖音短视频拍摄方案的七个执行环节</h2>
+        <p>真正落地的抖音短视频拍摄方案不是一句“拍得好看”，而是把目标、脚本、场景、器材、剪辑和发布节奏拆成可交付的清单。以下七步按实际项目顺序排布，可按账号体量裁剪。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>目标与人群定位</h3>
+          <p>先写清本条视频要解决的问题：是涨粉、种草还是引流到私域。明确人群年龄、观看场景与关键痛点，拍摄方案里所有镜头都要为这个目标服务。</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>选题与前三秒钩子</h3>
+          <p>围绕关键词延伸十五个选题，再筛出三个可执行的。钩子用反差、悬念、结果前置三种结构，前 1.5 秒内必须出现画面变化或文字冲击。</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>分镜脚本与台词节奏</h3>
+          <p>用表格把镜号、景别、运镜、时长、台词、字幕和音效写在同一行，保证现场状态清晰。口播类视频建议每 3 到 5 秒给一次画面切换点。</p>
+        </article>
+        <article class="step">
+          <div class="num">04</div>
+          <h3>场景与灯光布置</h3>
+          <p>竖屏画面窄，背景层次比宽画幅更关键。主光加轮廓光即可完成基础立体感，尽量让主体与背景保持两米以上距离，避免人物贴在墙上。</p>
+        </article>
+        <article class="step">
+          <div class="num">05</div>
+          <h3>器材与收音配置</h3>
+          <p>手机加稳定器适合多数日常内容；需要浅景深与产品细节时切换微单。收音优先放领夹麦，室内注意空调噪音，户外注意风噪与车辆干扰。</p>
+        </article>
+        <article class="step">
+          <div class="num">06</div>
+          <h3>拍摄节奏与素材管理</h3>
+          <p>每条镜头至少拍三遍：标准版、情绪版、备用版。素材按日期与镜号命名，现场同步备份，避免后期找不到关键空镜。</p>
+        </article>
+        <article class="step">
+          <div class="num">07</div>
+          <h3>剪辑、字幕与发布</h3>
+          <p>竖屏安全区留出上下各 12% 的界面遮挡空间。字幕字号不宜过小，封面统一视觉规范，发布时间结合账号活跃时段测试。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Templates / 方案模板</span>
+        <h2>按场景挑选可复用的抖音短视频拍摄方案</h2>
+        <p>不同品类对画面的要求差别很大。用标签筛选或搜索关键词，快速定位与你业务最接近的抖音短视频拍摄方案模板，再按实际条件替换脚本内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="口播" aria-pressed="false">口播讲解</button>
+        <button class="chip" data-filter="产品" aria-pressed="false">产品展示</button>
+        <button class="chip" data-filter="探店" aria-pressed="false">探店场景</button>
+        <button class="chip" data-filter="教程" aria-pressed="false">技能教程</button>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索方案关键词，如 灯光、口播" aria-label="搜索抖音短视频拍摄方案模板">
+        </div>
+      </div>
+
+      <div class="cards" id="caseList">
+
+        <article class="card" data-tag="口播 教程" data-title="三秒钩子口播短视频拍摄方案 知识讲解">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=80" alt="主播在补光灯前录制抖音口播短视频并查看提词器" loading="lazy" width="800" height="500">
+            <span class="tag">口播讲解</span>
+          </div>
+          <div class="card-body">
+            <h3>三秒钩子口播方案</h3>
+            <p>适合知识付费与咨询行业。用结论前置加反问开场，机位固定 50mm 等效焦段，人物居画面中线偏下，字幕上移避开底部评论栏。</p>
+            <div class="meta"><span>时长 45 秒</span><span>单机位</span><span>难度 ★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="产品" data-title="美妆产品开箱特写短视频拍摄方案 商品展示">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="美妆产品在柔光灯前进行微距特写拍摄的抖音商品短视频画面" loading="lazy" width="800" height="500">
+            <span class="tag">产品展示</span>
+          </div>
+          <div class="card-body">
+            <h3>产品开箱特写方案</h3>
+            <p>以质感为核心。用黑卡遮光制造轮廓，微距镜头从质地到上脸三段推进，每段 2 秒，转场使用同方向推镜，避免夸张音效。</p>
+            <div class="meta"><span>时长 30 秒</span><span>微距镜头</span><span>难度 ★★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="探店" data-title="餐饮门店探店短视频拍摄方案 空间氛围">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="餐饮门店内拍摄探店短视频时的餐桌与暖色灯光氛围画面" loading="lazy" width="800" height="500">
+            <span class="tag">探店场景</span>
+          </div>
+          <div class="card-body">
+            <h3>门店探店氛围方案</h3>
+            <p>路线为门头—动线—招牌菜—收尾特写。手持稳定器低机位推进，保留现场自然光，招牌菜用蒸汽作天然动效，不加人造特效。</p>
+            <div class="meta"><span>时长 60 秒</span><span>手持稳定器</span><span>难度 ★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="214">♡ <span>214</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="教程" data-title="手工技能教程短视频拍摄方案 步骤演示">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80" alt="桌面俯拍镜头记录手工制作的抖音技能教程短视频拍摄现场" loading="lazy" width="800" height="500">
+            <span class="tag">技能教程</span>
+          </div>
+          <div class="card-body">
+            <h3>桌面俯拍教程方案</h3>
+            <p>俯拍需要侧上方柔光箱加白色泡沫板补反光。步骤用数字角标标注，每个动作切一次镜，手部入画保持手腕不入画面边缘。</p>
+            <div class="meta"><span>时长 50 秒</span><span>俯拍支架</span><span>难度 ★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="73">♡ <span>73</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="口播 探店" data-title="职场人物访谈短视频拍摄方案 双机位">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="双机位访谈拍摄场景，摄影师与受访者在办公室对话录制短视频" loading="lazy" width="800" height="500">
+            <span class="tag">口播讲解</span>
+          </div>
+          <div class="card-body">
+            <h3>人物访谈双机位方案</h3>
+            <p>A 机正面中景、B 机侧 45 度抓反应镜头。采访前给出三条提纲，让回答围绕关键词展开，剪辑时用 B 机画面覆盖跳剪点。</p>
+            <div class="meta"><span>时长 90 秒</span><span>双机位</span><span>难度 ★★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="57">♡ <span>57</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="产品 教程" data-title="运动器材功能演示短视频拍摄方案 慢动作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=800&q=80" alt="室外使用运动器材拍摄慢动作抖音短视频的现场画面" loading="lazy" width="800" height="500">
+            <span class="tag">产品展示</span>
+          </div>
+          <div class="card-body">
+            <h3>功能演示慢动作方案</h3>
+            <p>拍摄帧率提到 120fps，用侧光勾出材质边缘。演示分三段：静态外观、功能拆解、使用场景，配合同一色调调色保持整体统一。</p>
+            <div class="meta"><span>时长 40 秒</span><span>120fps</span><span>难度 ★★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="142">♡ <span>142</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的抖音短视频拍摄方案，试试“口播”“灯光”“探店”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- KIT -->
+  <section id="kit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Equipment / 器材配置</span>
+        <h2>按预算分层的抖音短视频拍摄方案器材清单</h2>
+        <p>抖音短视频拍摄方案的稳定度，一半来自器材，一半来自流程。下面三档配置按实际预算递增，先满足收音与稳定，再考虑画幅与镜头。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">三档抖音短视频拍摄方案器材配置对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">配置档位</th>
+              <th scope="col">主机与稳定</th>
+              <th scope="col">灯光</th>
+              <th scope="col">收音</th>
+              <th scope="col">适用内容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>入门档</strong><br>预算 3000 元以内</td>
+              <td>手机 + 手持稳定器</td>
+              <td>一盏双色温LED常亮灯 + 白色反光板</td>
+              <td>领夹麦（有线或无线单通道）</td>
+              <td>口播分享、日常记录、差旅快拍</td>
+            </tr>
+            <tr>
+              <td><strong>进阶档</strong><br>预算 1 万元左右</td>
+              <td>微单 + 三脚架 + 轻量滑轨</td>
+              <td>主光柔光箱 + 轮廓灯 + 桌面补光</td>
+              <td>双通道无线麦 + 录音监听</td>
+              <td>产品特写、探店探店、教程演示</td>
+            </tr>
+            <tr>
+              <td><strong>专业档</strong><br>预算 3 万元以上</td>
+              <td>两机位微单 + 稳定器 + 小型摇臂</td>
+              <td>三点布光 + 背景氛围灯 + 遮光旗</td>
+              <td>多轨无线麦 + 独立录音机备份</td>
+              <td>人物访谈、品牌广告、系列栏目</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-2);font-size:.92rem;margin-top:1rem">提示：与其在镜头数量上堆预算，不如先把收音与灯光做扎实。多数抖音短视频拍摄方案的观感差距，来自背景杂乱与声音不清，而非画幅大小。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Craft / 实战解析</span>
+        <h2>让抖音短视频拍摄方案真正好用的细节</h2>
+        <p>方案写得漂亮不等于拍得顺利，现场变量往往集中在光线变化、人物状态与时间分配上。以下经验来自实际拍摄中的反复验证。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>竖屏构图先定安全区</h3>
+          <p>竖屏画面上下的界面遮挡是抖音短视频拍摄方案里最容易被忽略的一环。构图时把主体放在画面纵向的中段，字幕放在中下部而非贴底，这样即使评论区展开，信息也不会被压住。拍摄时可以在监视器上贴标记线，提前划出可读区域。</p>
+          <h3>光线稳定性比光线数量重要</h3>
+          <p>同一条视频内色温频繁变化，会让观众感到画面廉价。拍摄前统一色温并锁定白平衡，避免自动模式在人物移动时来回飘。室内关掉与主光不同色温的顶灯，是成本最低的画质提升方式。</p>
+          <h3>让镜头有任务</h3>
+          <p>每个镜头都要回答“这一秒观众看到了什么新信息”。如果三个连续镜头在说同一件事，就合并。分镜表里给每个镜头写一句话目的，是控制节奏最有效的手段，也是抖音短视频拍摄方案能否落地的重要标志。</p>
+          <h3>音画节奏跟着情绪走</h3>
+          <p>情绪上扬时可以用更短的镜头与更快的推镜，情绪平稳时允许长镜头与固定机位。不要在只需要交代信息的地方使用复杂运镜，也不要在情绪高点用一成不变的固定镜头。剪辑时先听声音再对画面，能大幅提升自然度。</p>
+          <h3>发布前检查清单</h3>
+          <p>字幕无错别字、无错位；封面与标题一致；视频清晰度与帧率匹配；音乐版权可用；话题标签覆盖关键词与场景词；结尾留一个明确行动指令。检查完再发布，避免后续修改影响推荐表现。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80" alt="剪辑台前回放竖屏抖音短视频素材，屏幕显示分镜与时间线" loading="lazy" width="900" height="600">
+          <figcaption>剪辑阶段按分镜回看素材，优先确认钩子镜头与收音质量，再调整转场与字幕位置。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ / 常见问题</span>
+        <h2>关于抖音短视频拍摄方案的常见疑问</h2>
+        <p>以下是执行项目中最常被问到的问题，涉及设备选择、预算分配与团队协作。点击展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>一条抖音短视频拍摄方案需要多少预算？</span>
+            <span class="msign" aria-hidden="true">+</span>
+          </button>
+          <div class="answer"><p>预算取决于内容复杂度。个人口播类方案在 3000 元以内即可完成基础配置；涉及产品特写与探店场景的进阶方案约 1 万元；需要双机位访谈或系列栏目的专业方案则建议预留 3 万元以上。关键是把预算优先分配给收音与灯光，这两项对成片观感的影响最直接。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>手机拍摄能做出合格的抖音短视频拍摄方案吗？</span>
+            <span class="msign" aria-hidden="true">+</span>
+          </button>
+          <div class="answer"><p>可以，前提是解决三件事：固定画面、稳定收音、控制光线。手机配合稳定器与领夹麦，再在窗边或常亮灯前拍摄，已经能满足日常口播与教程内容。区别主要在浅景深与动态范围，如果方案需要突出产品材质或复杂光影，再升级到微单更合适。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>分镜脚本一定要写得很细吗？</span>
+            <span class="msign" aria-hidden="true">+</span>
+          </button>
+          <div class="answer"><p>不需要画成专业分镜图。但至少要有镜号、景别、运镜、时长、台词与镜头目的六项。现场最耗时的是反复讨论“下一条拍什么”，有了简表就能把时间留给表演与光线调整。团队拍摄时，分镜表也是摄影、灯光与表演之间的共同语言。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>室内拍摄如何避免画面发灰？</span>
+            <span class="msign" aria-hidden="true">+</span>
+          </button>
+          <div class="answer"><p>先关掉与主光色温不一致的顶灯，再把主体与背景拉开两米以上距离，然后加一盏侧后方轮廓灯。白墙会反射大量杂光，必要时用深色布料或背景板压暗一侧。最后在后期轻微提高对比与对比度，避免过度锐化。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>一条抖音短视频拍摄方案通常需要几天？</span>
+            <span class="msign" aria-hidden="true">+</span>
+          </button>
+          <div class="answer"><p>简单口播内容可当日完成：半天拍摄，半天剪辑。产品特写与探店场景通常需要 1 到 2 天，包含踩点与布光测试。双机位访谈或系列栏目建议预留 3 天，用于访谈提纲打磨、现场拍摄与多版本剪辑。提前确认场地与设备状态，能显著压缩现场时间。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>如何判断拍摄方案的节奏是否合适？</span>
+            <span class="msign" aria-hidden="true">+</span>
+          </button>
+          <div class="answer"><p>剪辑完成后先静音看一遍，再闭眼听一遍。静音时如果画面信息停滞超过三秒，说明节奏偏慢；听音频时如果信息重复或语句过密，说明节奏偏快。好的抖音短视频拍摄方案会让画面与声音各自都能独立传达内容，合起来才更紧。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#F0C27B">Contact / 咨询</span>
+          <h2>把你的抖音短视频拍摄方案交给专业团队</h2>
+          <p>告诉我们你的行业、账号现状与想解决的目标，我们会给出一份包含选题方向、分镜结构与器材建议的方案草案，并说明拍摄周期与预算区间。</p>
+          <ul class="cta-list">
+            <li>免费方案初步评估与选题方向建议</li>
+            <li>按品类匹配可复用的分镜模板</li>
+            <li>拍摄现场执行与后期交付一体</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:hello@yunjing-studio.example">发送需求</a>
+            <a class="btn btn-ghost" href="#cases">回到方案模板</a>
+          </div>
+        </div>
+        <div>
+          <div class="stat" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22)">
+            <b style="color:#fff">周一至周六</b>
+            <span style="color:#CFE8E5">10:00 — 19:00 现场与线上沟通</span>
+          </div>
+          <div class="stat" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);margin-top:.8rem">
+            <b style="color:#fff">48 小时内</b>
+            <span style="color:#CFE8E5">提交初步拍摄方案与预算说明</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>匀镜短视频工坊</h3>
+        <p>专注抖音短视频拍摄方案设计与现场执行，服务品牌账号、本地商户与个人创作者。以流程化方案替代临场发挥，让每一条内容都有可复用的标准。</p>
+      </div>
+      <div>
+        <h3>方案导航</h3>
+        <ul>
+          <li><a href="#flow">拍摄流程</a></li>
+          <li><a href="#cases">方案模板</a></li>
+          <li><a href="#kit">器材配置</a></li>
+          <li><a href="#craft">实战解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#cases">口播讲解方案</a></li>
+          <li><a href="#cases">产品展示方案</a></li>
+          <li><a href="#cases">探店场景方案</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 匀镜短视频工坊 · 抖音短视频拍摄方案服务</span>
+      <span>方案模板仅供执行参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" data-show="false">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"匀镜短视频工坊",
+      "url":"https://www.yunjing-studio.example/",
+      "description":"抖音短视频拍摄方案全流程拆解与可复用模板",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"匀镜短视频工坊",
+      "url":"https://www.yunjing-studio.example/",
+      "slogan":"把每一条短视频拍得像排过队",
+      "areaServed":"CN",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"业务咨询",
+        "email":"hello@yunjing-studio.example",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"一条抖音短视频拍摄方案需要多少预算？",
+          "acceptedAnswer":{"@type":"Answer","text":"个人口播类方案3000元以内可完成基础配置，产品特写与探店约1万元，双机位访谈或系列栏目建议预留3万元以上。"}
+        },
+        {
+          "@type":"Question",
+          "name":"手机拍摄能做出合格的抖音短视频拍摄方案吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，前提是固定画面、稳定收音与控制光线。手机配合稳定器与领夹麦即可满足日常口播与教程内容。"}
+        },
+        {
+          "@type":"Question",
+          "name":"分镜脚本一定要写得很细吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"至少包含镜号、景别、运镜、时长、台词与镜头目的六项即可，不必绘制专业分镜图。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle && siteNav){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.getAttribute('data-open') === 'true';
+      siteNav.setAttribute('data-open', String(!open));
+      navToggle.setAttribute('aria-expanded', String(!open));
+      navToggle.textContent = !open ? '✕ 收起' : '☰ 菜单';
+    });
+    siteNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          siteNav.setAttribute('data-open','false');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰ 菜单';
+        }
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.setAttribute('data-show','true');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.setAttribute('data-show','false');
+    }, 2000);
+  }
+
+  /* ---------- 方案筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseList .card'));
+  var searchInput = document.getElementById('caseSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + (card.textContent || '');
+      var matchTag = (activeTag === 'all') || tag.indexOf(activeTag) > -1;
+      var matchQuery = !q || title.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyNote) emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      applyFilter();
+      if(searchInput.value.trim().length >= 2){
+        var n = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+        showToast(n > 0 ? '找到 ' + n + ' 个匹配的拍摄方案' : '暂无匹配，试试其他关键词');
+      }
+    });
+  }
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var num = liked ? base + 1 : base;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span>' + num + '</span>';
+      btn.setAttribute('data-active', String(liked));
+      btn.setAttribute('aria-pressed', String(liked));
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.setAttribute('data-active', String(!on));
+      btn.textContent = !on ? '★ 已收藏' : '☆ 收藏';
+      showToast(!on ? '已加入收藏，可在方案列表中回看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn = item.querySelector('button');
+    var answer = item.querySelector('.answer');
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', String(!open));
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    toTop.setAttribute('data-show', String(window.scrollY > 420));
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + id;
+            if(match) a.setAttribute('aria-current','true');
+            else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
