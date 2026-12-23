@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狗爹_狗爹品牌官网_宠物营养与家庭服务</title>
+<meta name="description" content="狗爹是专注犬类营养与家庭服务的宠物品牌，提供犬粮、营养补充、寄养训练与上门护理，守护狗狗一生健康。">
+<meta name="keywords" content="狗爹,狗爹品牌,宠物营养,犬粮,狗狗寄养,宠物护理,狗爹官网">
+<meta name="author" content="狗爹">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.goudiepet.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="狗爹_狗爹品牌官网_宠物营养与家庭服务">
+<meta property="og:description" content="狗爹专注犬类营养与家庭服务，以科学配方与专业护理，陪伴每一只狗狗健康成长。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1200&q=70">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1f5f5b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "狗爹",
+  "alternateName": "狗爹宠物营养",
+  "url": "https://www.goudiepet.example/",
+  "logo": "https://www.goudiepet.example/logo.svg",
+  "description": "狗爹是专注犬类营养与家庭服务的宠物品牌，提供犬粮、营养补充、寄养训练与上门护理。",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-820-1216",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://weibo.com/goudiepet",
+    "https://www.xiaohongshu.com/goudiepet"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-2:#2f8f86;
+  --brand-3:#7fd0c4;
+  --accent:#e8843c;
+  --accent-soft:#fdece0;
+  --ink:#132422;
+  --ink-2:#3b5450;
+  --muted:#6a807c;
+  --line:#dbe6e4;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(19,36,34,.08);
+  --shadow-hover:0 16px 40px rgba(19,36,34,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+button,input,textarea{font-family:inherit;font-size:1rem}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:.5px}
+h3{font-size:clamp(1.1rem,1.7vw,1.32rem)}
+p{margin:0 0 1em}
+.container{width:min(var(--max),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+  width:min(var(--max),92vw);margin-inline:auto;
+}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:1px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.8rem;height:.8rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-3),var(--brand));
+  box-shadow:0 0 0 4px rgba(47,143,134,.14);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;align-items:center}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e3f1ef;color:var(--brand)}
+.nav a[aria-current="true"]{color:var(--brand);background:#e3f1ef}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-weight:700;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(900px 380px at 85% -10%,#cdeae5 0%,transparent 62%),
+    radial-gradient(700px 320px at 0% 110%,#fdece0 0%,transparent 60%),
+    var(--bg);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#e3f1ef;color:var(--brand);font-weight:700;font-size:.82rem;
+  padding:.35rem .85rem;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);letter-spacing:1px;margin-bottom:.7rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.4rem;border-radius:12px;font-weight:700;border:2px solid transparent;
+  cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,91,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,95,91,.34);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;left:-4%;bottom:-6%;background:#fff;border-radius:16px;
+  padding:.85rem 1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;gap:.7rem;align-items:center;max-width:15rem;
+}
+.float-card strong{display:block;color:var(--brand);font-size:1.05rem}
+.float-card small{color:var(--muted)}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(2rem,5vw,3.2rem);
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);font-size:1rem}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+.band{background:#fff;border-block:1px solid var(--line)}
+
+/* product grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-weight:600;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:min(260px,100%)}
+.search-box input{border:0;outline:none;background:transparent;width:100%;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-weight:700}
+.search-box button:hover{background:var(--brand-2)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfe0db}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/11}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.78rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin:0;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.3rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[data-liked="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn[data-fav="true"]{background:#e3f1ef;border-color:var(--brand);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 0}
+.count-hint{font-size:.85rem;color:var(--muted)}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+}
+
+/* care steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.9rem;font-weight:800;color:#cfe9e5;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.05rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{max-height:22rem;padding-bottom:1.05rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .2s,box-shadow .2s}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.news-item h3{font-size:1.05rem;margin:.45rem 0}
+.news-item p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,#164a47 60%,#123c3a 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 50px rgba(19,60,58,.28);
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#cfe9e5;margin:0}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-end}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:var(--brand-3);color:#0d302d}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* footer */
+.site-footer{background:#0f2a28;color:#b9d3cf;padding:3rem 0 1.5rem;margin-top:clamp(2.5rem,6vw,4rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9d3cf;display:block;padding:.18rem 0;font-size:.93rem}
+.site-footer a:hover{color:var(--brand-3)}
+.site-footer .logo{color:#fff;margin-bottom:.7rem}
+.site-footer .logo .dot{box-shadow:0 0 0 4px rgba(127,208,196,.18)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.92rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,42,40,.55);display:grid;place-items:center;
+  padding:1rem;opacity:0;pointer-events:none;transition:opacity .22s;z-index:120;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:32rem;width:100%;
+  box-shadow:var(--shadow-hover);transform:translateY(14px);transition:transform .25s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-panel{transform:translateY(0)}
+.modal-panel h3{margin-bottom:.4rem}
+.modal-close{float:right;border:0;background:#eef5f4;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1rem;color:var(--ink-2)}
+.modal-close:hover{background:#dbe9e7}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;margin-left:0;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .float-card{left:auto;right:.6rem;bottom:-1rem;max-width:12rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="狗爹首页"><span class="dot" aria-hidden="true"></span>狗爹</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#products">狗爹产品</a></li>
+        <li><a href="#nutrition">营养理念</a></li>
+        <li><a href="#service">家庭服务</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系狗爹</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">狗爹 · 犬类营养与家庭服务</span>
+          <h1>让每一只狗，都被<span>狗爹</span>认真照顾</h1>
+          <p class="lead">狗爹成立于2016年，从一袋犬粮做到整套家庭养犬方案。我们相信，好的宠物营养不是堆砌成分，而是把犬种体型、年龄阶段与日常活动量都算进去，再交到主人手里。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">浏览狗爹产品</a>
+            <a class="btn btn-ghost" href="#service">预约上门护理</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=900&q=70" alt="狗爹品牌宣传图：一只健康的金毛犬在草地上望向镜头" loading="eager" width="900" height="675">
+          <div class="float-card">
+            <div>
+              <strong>12 年</strong>
+              <small>专注犬类营养配方研发</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stats" aria-label="狗爹品牌数据">
+        <div class="stat"><b>86 万+</b><span>服务家庭</span></div>
+        <div class="stat"><b>37 款</b><span>犬粮与营养单品</span></div>
+        <div class="stat"><b>120 城</b><span>上门护理覆盖</span></div>
+        <div class="stat"><b>4.9 分</b><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Products</span>
+        <h2>狗爹产品：按犬种和生命阶段选，不靠猜</h2>
+        <p>狗爹把犬粮体系拆成幼犬、成犬、老年犬与活泼型四类，每一款都标注了适合的体重区间和每日建议喂食量。你可以用标签筛选，也可以直接搜索犬种名称。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="产品标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="幼犬" aria-pressed="false">幼犬</button>
+          <button class="chip" data-filter="成犬" aria-pressed="false">成犬</button>
+          <button class="chip" data-filter="老年犬" aria-pressed="false">老年犬</button>
+          <button class="chip" data-filter="护理" aria-pressed="false">日常护理</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip">搜索狗爹产品</label>
+          <input id="searchInput" type="search" placeholder="搜索：犬粮 / 羊奶粉 / 护毛" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="count-hint" id="countHint" aria-live="polite">当前显示 6 款狗爹产品</p>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-tags="成犬 幼犬">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=70" alt="狗爹全价成犬粮颗粒" loading="lazy" width="700" height="480">
+            <span class="tag">狗爹 · 高蛋白</span>
+          </div>
+          <div class="card-body">
+            <h3>狗爹全价成犬粮 · 三文鱼配方</h3>
+            <p>为1至7岁中大型成犬设计，鲜肉占比标注清楚，添加鱼油与卵磷脂，日常维持被毛与关节状态。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" data-count="248" type="button">赞 <span>248</span></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="幼犬 护理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=700&q=70" alt="狗爹幼犬羊奶粉与喂养用具" loading="lazy" width="700" height="480">
+            <span class="tag">狗爹 · 幼犬</span>
+          </div>
+          <div class="card-body">
+            <h3>狗爹幼犬羊奶粉 · 过渡配方</h3>
+            <p>适合离乳期与刚到家的幼犬，冲泡后细腻易消化，帮助幼犬从母乳平稳过渡到固体食物。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" data-count="196" type="button">赞 <span>196</span></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="老年犬 护理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=700&q=70" alt="狗爹老年犬关节护理配方犬粮" loading="lazy" width="700" height="480">
+            <span class="tag">狗爹 · 老年犬</span>
+          </div>
+          <div class="card-body">
+            <h3>狗爹老年犬关节支持粮</h3>
+            <p>面向7岁以上犬只，控制磷含量并加入软骨素与葡萄糖胺，颗粒更松软，方便牙口不佳的狗狗咀嚼。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" data-count="173" type="button">赞 <span>173</span></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成犬 护理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=700&q=70" alt="狗爹犬用护毛营养油瓶装" loading="lazy" width="700" height="480">
+            <span class="tag">狗爹 · 护理</span>
+          </div>
+          <div class="card-body">
+            <h3>狗爹犬用护毛营养油</h3>
+            <p>按体重滴喂，帮助改善干枯打结的被毛。多种不饱和脂肪酸配比，适合换毛季与洗澡后使用。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" data-count="141" type="button">赞 <span>141</span></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="幼犬 成犬">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&fit=crop&w=700&q=70" alt="狗爹冻干肉类零食小包装" loading="lazy" width="700" height="480">
+            <span class="tag">狗爹 · 零食</span>
+          </div>
+          <div class="card-body">
+            <h3>狗爹冻干鸡胸肉训练粒</h3>
+            <p>适口性好、便于分装，适合训练奖励与外出携带。单一肉源，可减少换粮期的口味排斥。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" data-count="164" type="button">赞 <span>164</span></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="护理 老年犬">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=70" alt="狗爹口腔清洁肠护理套装" loading="lazy" width="700" height="480">
+            <span class="tag">狗爹 · 肠道</span>
+          </div>
+          <div class="card-body">
+            <h3>狗爹肠道益生菌与口腔护理套装</h3>
+            <p>软便、口气重的时候用得上。益生菌粉与水溶性护理液，按说明分次使用，两到四周为一周期。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" data-count="129" type="button">赞 <span>129</span></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的狗爹产品，换个关键词试试，比如“幼犬”或“护毛”。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="nutrition">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="kicker">Nutrition</span>
+          <h2>狗爹的营养理念：先看狗狗，再看成分表</h2>
+          <p>狗爹在配方设计上坚持一个顺序：先按犬种体型、年龄与日常活动量做分段，再根据分段决定蛋白质与脂肪的比例。同样一袋狗粮，给边牧和给法斗，喂食量并不一样。</p>
+          <p>我们与多家宠物营养实验室保持长期合作，每一批原料进场都要做基础水分与蛋白检测。检测报告会随批次编号同步在狗爹的小程序里，主人可以自己查。</p>
+          <ul class="checklist">
+            <li>按体重区间标注每日喂食量，减少“凭感觉”喂食</li>
+            <li>原料表按含量排序，肉类来源可追溯</li>
+            <li>不添加人工色素，颗粒颜色随原料批次自然变化</li>
+            <li>换粮按七天过渡法，狗爹客服提供逐日配比表</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=70" alt="狗爹营养师正在为宠物犬检查身体状态" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Service</span>
+        <h2>狗爹家庭服务：上门护理与寄养训练</h2>
+        <p>除了产品，狗爹在120座城市提供上门护理。护理师带证上门，服务前会电话确认狗狗的性格与禁忌，服务结束后留下当次记录，方便下一次衔接。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>预约与信息确认</h3>
+          <p>填写犬种、体重、年龄与是否害怕陌生环境，狗爹安排最合适的护理师。</p>
+        </div>
+        <div class="step">
+          <h3>上门前健康核对</h3>
+          <p>核对疫苗接种与近期用药记录，确认无发热、呕吐等异常再做护理。</p>
+        </div>
+        <div class="step">
+          <h3>基础护理与陪伴</h3>
+          <p>包含梳毛、清洁耳道、修剪指甲与陪玩，时长按预约档位执行。</p>
+        </div>
+        <div class="step">
+          <h3>护理记录归档</h3>
+          <p>拍照并记录用到的产品，主人可在狗爹小程序里查看完整服务单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于狗爹的常见问题</h2>
+        <p>我们在客服后台整理了被问得最多的几件事，点击展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">狗爹的犬粮可以中途换配方吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以，但需要七到十天过渡。建议前两天新粮占四分之一，中间逐步提高到一半，最后三天完全替换。如果在过渡期出现软便，把进度放慢两到三天即可，不必立刻停食。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">幼犬多大可以开始吃狗爹幼犬粮？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">一般建议在四到六周龄开始尝试。先用狗爹幼犬羊奶粉把粮泡软，让幼犬适应咀嚼，等乳牙长出后再逐步减少浸泡时间。八周龄后按体重表喂食。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">上门护理服务覆盖哪些城市？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">目前覆盖120座城市，以省会与主要地级市为主。在狗爹小程序输入居住区域，会显示当月可预约的时段与护理师档期，临时取消不收取费用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老年犬粮和成犬粮核心差别在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">老年犬粮降低了磷与钠的比例，提高了纤维与关节支持成分，并把颗粒做得更松软一些。对于活动量下降的狗狗，这有助于控制体重和减轻关节负担。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何查验狗爹产品的批次检测报告？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">包装袋侧面印有批次编号，打开狗爹小程序进入“批次查询”，输入编号即可看到对应批次的水分、粗蛋白与粗脂肪检测数值。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2>狗爹笔记：犬类营养与养护资讯</h2>
+        <p>养护这件事，靠的是日常判断。这里记录狗爹营养师与服务团队的真实观察。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026.11.28</time>
+          <h3>换毛季，狗爹建议先把梳毛工具换掉</h3>
+          <p>针梳不是越密越好。针对双层被毛的犬种，先松底层绒毛再梳理表层，比一次梳到底更能减少打结与皮肤拉扯。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026.11.12</time>
+          <h3>冬天遛狗的时间表，和热量一起调整</h3>
+          <p>气温下降后，狗狗的活动量与饮水量都会变化。狗爹营养师建议结合每日运动时长微调喂食量，而不是直接加量。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <h3>小型犬的口腔护理，为什么总被忽略</h3>
+          <p>体型小的犬只牙列拥挤，食物残渣更容易停留。狗爹家庭服务里的口腔清洁项目，预约量的增长说明更多主人开始重视。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>现在就和狗爹聊聊你的狗狗</h2>
+          <p>告诉我们犬种、年龄和目前最困扰你的问题，狗爹营养师会在一个工作日内给出喂养建议。也欢迎预约上门护理。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="tel:4008201216">拨打 400-820-1216</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="dot" aria-hidden="true"></span>狗爹</div>
+        <p>狗爹专注犬类营养与家庭服务，为不同犬种与生命阶段提供犬粮、营养补充、上门护理与寄养训练支持。</p>
+      </div>
+      <div>
+        <h3>产品与服务</h3>
+        <a href="#products">狗爹产品列表</a>
+        <a href="#nutrition">营养理念</a>
+        <a href="#service">上门护理服务</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>关于狗爹</h3>
+        <a href="#top">品牌首页</a>
+        <a href="#news">狗爹笔记</a>
+        <a href="#contact">联系与预约</a>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <p>客服热线：400-820-1216<br>服务时间：每日 09:00–20:00<br>邮箱：hello@goudiepet.example</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 狗爹 · 保留所有权利</span>
+      <span>本站内容用于品牌信息展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">狗爹服务提示</h3>
+    <p id="modalText">狗爹的服务以确认信息为起点。请先核对狗狗的年龄、体重与近期健康状况，再选择对应的产品与护理方案。</p>
+    <p>如需人工协助，可拨打 400-820-1216，或在小程序内提交服务预约。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 顶部导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if (s && s.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var countHint = document.getElementById('countHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+  var inputValue = '';
+
+  function applyFilter(){
+    var visible = 0;
+    var q = inputValue.trim().toLowerCase();
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase() + ' ' + tags.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    countHint.textContent = '当前显示 ' + visible + ' 款狗爹产品';
+    emptyState.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    inputValue = searchInput.value;
+    applyFilter();
+    showToast(inputValue ? '已按“' + inputValue + '”筛选狗爹产品' : '已显示全部狗爹产品');
+  });
+  searchInput.addEventListener('input', function(){
+    inputValue = searchInput.value;
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = Number(btn.getAttribute('data-count'));
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var next = liked ? base : base + 1;
+      btn.setAttribute('data-liked', liked ? 'false' : 'true');
+      btn.querySelector('span').textContent = next;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', fav ? 'false' : 'true');
+      btn.textContent = fav ? '收藏' : '已收藏';
+      showToast(fav ? '已取消收藏该狗爹产品' : '已收藏该狗爹产品');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给其他狗主人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 信息弹窗 */
+  var modal = document.getElementById('infoModal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  var ctaPhone = document.querySelector('#contact .btn-primary');
+  if (ctaPhone) {
+    ctaPhone.addEventListener('click', function(e){
+      if (window.innerWidth < 480) {
+        e.preventDefault();
+        openModal();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
